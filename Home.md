@@ -2,9 +2,9 @@
 
 ## <ins>[table of contents](#table-of-contents)</ins>
 * [Installation](#Installation)
-* [createCaptcha]()
-* [createSusImage]()
-* [createHugImage]()
+* [createCaptcha](https://github.com/FuntyGithub/funtyCanvas/wiki/createCaptcha)
+* [createSusImage](https://github.com/FuntyGithub/funtyCanvas/wiki/createSusImage)
+* [createHugImage](https://github.com/FuntyGithub/funtyCanvas/wiki/createHugImage)
 
 ## Installation
 ``npm i @funty/funty-canvas``
