@@ -1,5 +1,4 @@
-# createCaptcha function
-This function lets you create a captcha.
+This function lets you create a captcha.<br>
 ![](https://cdn.discordapp.com/attachments/679392991533858858/964546316585824346/captcha.png)
 
 ## captcha function arguments:
