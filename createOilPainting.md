@@ -1,4 +1,5 @@
 > ###  This function is Experimental!  
+> not yet in the npmjs.org package  
 
 This function is using canvas to make a image in oil painting style.  
 
